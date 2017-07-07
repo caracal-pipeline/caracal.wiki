@@ -1,3 +1,3 @@
-[Install]  
-[Documentation]  
-[Tutorial]  
+[[Install]]  
+[[Documentation]]  
+[[Tutorial]]  
