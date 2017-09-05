@@ -28,7 +28,7 @@
 <a name="2017-05-07-08-19-43"></a>
 ## 2017-05-07 08:19:43 1494145182.h5
 
-<a href="1494145182.h5 http://kat-archive.kat.ac.za/archive2/data/MeerKATAR1/telescope_products/2017/05/07/1494145182.h5" target="_blank">1494145182.h5</a>
+<a href="http://kat-archive.kat.ac.za/archive2/data/MeerKATAR1/telescope_products/2017/05/07/1494145182.h5" target="_blank">1494145182.h5</a>
 
 <a href="1494145182.h5 http://kat-archive.kat.ac.za/archive2/data/MeerKATAR1/telescope_products/2017/05/07/1494145182.h5" target="_blank">1494145182.h5 http://kat-archive.kat.ac.za/archive2/data/MeerKATAR1/telescope_products/2017/05/07/1494145182.h5</a>
 
