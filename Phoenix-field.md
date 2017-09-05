@@ -4,14 +4,29 @@
 ## 2017-09-05 08:41:14
 
 ### Locations
-Data set:
 <a href="/var/kat/archive2/data/MeerKATAR1/telescope_products/2017/09/05/1504600871.h5">1504600871.h5</a>)
-
-Data set location: 
 
 <a href="/var/kat/archive2/data/MeerKATAR1/telescope_products/2017/09/05/1504600871.h5">/var/kat/archive2/data/MeerKATAR1/telescope_products/2017/09/05/1504600871.h5</a>)
 
-[Archive link](http://kat-archive.kat.ac.za:8080/archive_search/#{"ei":"20170829-0068","so":true, "r":true,"k":true,"a":true,"b":true,"ob":"1","rs":{}})
+<a href="http://kat-archive.kat.ac.za:8080/archive_search/#{%22t%22:%22Phoenix%22,%22so%22:true,%22r%22:true,%22k%22:true,%22a%22:true,%22l%22:true,%22b%22:true,%22rs%22:{}}">Archive link</a>
+
+### Remarks
+
+### Report
+
+
+## Combined: 2017-09-05 08:41:14 ...
+
+### Locations
+<a href="/var/kat/archive2/data/MeerKATAR1/telescope_products/2017/09/05/1504600871.h5">1504600871.h5</a>)
+...
+
+<a href="/var/kat/archive2/data/MeerKATAR1/telescope_products/2017/09/05/1504600871.h5">/var/kat/archive2/data/MeerKATAR1/telescope_products/2017/09/05/1504600871.h5</a>)
+...
+
+<a href="http://kat-archive.kat.ac.za:8080/archive_search/#{%22t%22:%22Phoenix%22,%22so%22:true,%22r%22:true,%22k%22:true,%22a%22:true,%22l%22:true,%22b%22:true,%22rs%22:{}}">Archive link</a>
+...
+
 ### Remarks
 
 ### Report
