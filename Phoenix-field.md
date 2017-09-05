@@ -17,7 +17,7 @@
 ### Report
 
 
-<a name="Combined-2017-09-05-08-41-14">## Combined: 2017-09-05 08:41:14 ...</a>
+<a name="Combined-2017-09-05-08-41-14"></a>## Combined: 2017-09-05 08:41:14 ...
 
 ### Locations
 <a href="/var/kat/archive2/data/MeerKATAR1/telescope_products/2017/09/05/1504600871.h5">1504600871.h5</a>
