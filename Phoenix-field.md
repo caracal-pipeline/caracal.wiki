@@ -1,7 +1,7 @@
 # Observation reports: Phoenix deep field
 ## <a href="https://skaafrica.atlassian.net/browse/MKAIV-608" target="_blank">JIRA ticket MKAIV-608</a>
-- [2017-09-05 08:41:14](#2017-09-05 08:41:14)
-- [Combined: 2017-09-05 08:41:14 ...](#Combined: 2017-09-05 08:41:14 ...)
+- [2017-09-05 08:41:14](#2017-09-05-08:41:14)
+- [Combined: 2017-09-05 08:41:14 ...](#Combined:-2017-09-05-08:41:14)
 
 ## 2017-09-05 08:41:14
 
