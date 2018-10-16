@@ -1,3 +1,3 @@
 [[Install]]  
 [[Documentation]]  
-[[MeerKATHI Products]]
+[[MeerKATHI Output Products]]
