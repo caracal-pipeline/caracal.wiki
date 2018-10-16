@@ -1,6 +1,7 @@
 These are the main steps and output products of the default Cross-Calibration done by `MeerKATHI`.
  
 1. **Delay calibration** (not always necessary)
+    
     Estimates antenna based time delays of bandpass calibrator for each scan. **output**: `meerkathi_prefix_1gc1-K0-delay.png`
 
 
