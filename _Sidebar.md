@@ -4,7 +4,7 @@
         * [Notes on installation](https://github.com/ska-sa/meerkathi/wiki/Developing-MeerKATHI)
     * [Usage instructions](https://github.com/ska-sa/meerkathi/wiki/Documentation)
         * [Notes on usage instructions](https://github.com/ska-sa/meerkathi/wiki/Tutorial-:-IC-5264)
-    * [Data reduction steps & products](https://github.com/ska-sa/meerkathi/wiki/MeerKATHI-Output-Products)
+    * [Workers & products](https://github.com/ska-sa/meerkathi/wiki/MeerKATHI-Output-Products)
         * [Cross-Calibration](https://github.com/ska-sa/meerkathi/wiki/Cross-Calibration)    
             * [Notes on Calibration](https://github.com/ska-sa/meerkathi/wiki/Calibrating-Calibrators)
         * [Inspect data](https://github.com/ska-sa/meerkathi/wiki/Inspect-Data)
