@@ -18,6 +18,7 @@
         * [NGC 4993](https://github.com/ska-sa/meerkathi/wiki/NGC4993)
         * [Phoenix deep-field](https://github.com/ska-sa/meerkathi/wiki/Phoenix-deep-field)
         * [Three calibrators imaging](https://github.com/ska-sa/meerkathi/wiki/Three-calibrator-imaging)
+        * [Fornax A](https://github.com/ska-sa/meerkathi/wiki/FornaxA)
     * [Miscellaneous]()
         * [Coms & Issues & Solutions](https://github.com/ska-sa/meerkathi/wiki/MeerKATHI-wiki)
         * [TeX formulas](https://github.com/ska-sa/meerkathi/wiki/Latex-formulas)
