@@ -1,5 +1,5 @@
 * [Home](https://github.com/ska-sa/meerkathi/wiki)
-* [Documentation]()
+* [Documentation](https://github.com/ska-sa/meerkathi/wiki/Documentation-TOC)
     * [Installation](https://github.com/ska-sa/meerkathi/wiki/Install)
         * [Notes on installation](https://github.com/ska-sa/meerkathi/wiki/Developing-MeerKATHI)
     * [Usage instructions](https://github.com/ska-sa/meerkathi/wiki/Documentation)
