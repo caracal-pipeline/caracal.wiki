@@ -22,3 +22,4 @@
     * [Miscellaneous](https://github.com/ska-sa/meerkathi/wiki/Miscellanaeus)
         * [Coms & Issues & Solutions](https://github.com/ska-sa/meerkathi/wiki/MeerKATHI-wiki)
         * [TeX formulas](https://github.com/ska-sa/meerkathi/wiki/Latex-formulas)
+        * [Reports template](https://github.com/ska-sa/meerkathi/wiki/Reports-template)
