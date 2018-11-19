@@ -19,6 +19,6 @@
         * [Phoenix deep-field](https://github.com/ska-sa/meerkathi/wiki/Phoenix-deep-field)
         * [Three calibrators imaging](https://github.com/ska-sa/meerkathi/wiki/Three-calibrator-imaging)
         * [Fornax A](https://github.com/ska-sa/meerkathi/wiki/Fornax-A)
-    * [Miscellaneous]()
+    * [Miscellaneous](https://github.com/ska-sa/meerkathi/wiki/Miscellanaeus)
         * [Coms & Issues & Solutions](https://github.com/ska-sa/meerkathi/wiki/MeerKATHI-wiki)
         * [TeX formulas](https://github.com/ska-sa/meerkathi/wiki/Latex-formulas)
