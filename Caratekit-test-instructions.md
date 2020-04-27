@@ -25,3 +25,9 @@ Define
 * Docker-long test:``caratekit.sh -ws ${workspace} -td ${testdata_long} -lc ${caracal} -ct ${testname} -da -or -f``
 
 The long test uses the config file carateConfig.yml in sample_configurations, the short test uses the config file minimalConfig.yml in sample_configurations.
+
+# More use cases
+https://github.com/ska-sa/caracal/issues/859
+
+# How to use caratekit to reduce data
+https://caracal.readthedocs.io/en/latest/manual/caratekit_utility/index.html
