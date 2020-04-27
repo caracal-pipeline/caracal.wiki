@@ -24,4 +24,4 @@ Define
 * Docker-short test: ``caratekit.sh -ws ${workspace} -td ${testdata_short} -lc ${caracal} -ct ${testname} -dm -or -f``
 * Docker-long test:``caratekit.sh -ws ${workspace} -td ${testdata_long} -lc ${caracal} -ct ${testname} -da -or -f``
 
-The long test uses the config file carateConfig.yml in sample_configurations, the short test uses the config file minimalConfig.yml
+The long test uses the config file carateConfig.yml in sample_configurations, the short test uses the config file minimalConfig.yml in sample_configurations.
