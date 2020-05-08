@@ -1,6 +1,2 @@
 [[Caratekit test instructions]]  
 [[Radiopadre notebook pre release]]    
-[[Install]]  
-[[Documentation]]  
-[[MeerKATHI Output Products]]  
-[[Commissioning Observations]]
