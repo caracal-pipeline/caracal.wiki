@@ -1,1 +1,3 @@
 * [Home](https://github.com/ska-sa/meerkathi/wiki)
+  * [[Caratekit test instructions]]  
+  * [[Radiopadre notebook pre release]]    
