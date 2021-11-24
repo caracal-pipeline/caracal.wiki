@@ -16,7 +16,6 @@ Steps:
 #SBATCH --job-name='stimela_pull'
 #SBATCH --cpus-per-task=10
 #SBATCH --mem=8GB
-#SBATCH --partition=MAIN
 #SBATCH --output=runjob-%j-stdout.log
 #SBATCH --error=runjob-%j-stderr.log
 #SBATCH --time=5:00:00
