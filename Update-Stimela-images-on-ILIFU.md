@@ -3,7 +3,7 @@ _This assumes that i) you have write permissions for /software/astro/caracal/ an
 
 Steps:
 1. Activate your virtual environment (let's assume venv is the name of your virtual environment): _source venv/bin/activate_ .
-2. Clean out the previous Stimela installation (if not the latest version already) by: _stimela clean -ac_ followed by _rm -rf ~/.stimela_ .
+2. Clean out the previous Stimela installation (if not the latest version already) by: ~ _stimela clean -ac_ followed by ~ _rm -rf ~/.stimela_ .
 3. Update the Stimela version to the latest release version by: _pip install stimela -U_ .
 4. Deactivate your virtual environment by: _deactivate_ .
 5. Write and save a sbatch script in the following format:
