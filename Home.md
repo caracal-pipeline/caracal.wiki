@@ -6,7 +6,7 @@
 
 ## Memos
 
-[[CARACal cookbook for a CASA user]](https://github.com/rubyvanrooyen/caracal/wiki)
+[CARACal cookbook for a CASA user](https://github.com/rubyvanrooyen/caracal/wiki)
 
 ***
 
