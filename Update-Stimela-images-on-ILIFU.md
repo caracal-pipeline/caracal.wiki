@@ -30,7 +30,7 @@ stimela pull -s
 deactivate
 
 ```
-To avoid confusion: replace **username** by your actual username; **/scratch/users/username/path-to-stimela-image-folder** by the actual path defined by the variable STIMELA_PULLFOLDER set in your .bashrc file. The slurm job time set by **--time** is based on the last update which took 4.5 hours; please increase it according to your need or if your job goes down in flames due to running short of time.
+To avoid confusion: replace **username** by your actual username; **/scratch/users/username/path-to-stimela-image-folder** by the actual path defined by the variable `SINGULARITY_PULLFOLDER` set in your .bashrc file. The slurm job time set by **--time** is based on the last update which took 4.5 hours; please increase it according to your need or if your job goes down in flames due to running short of time.
 
 6. Submit the sbatch script above (let's call the file **stimela_pull.sh**) to slurm by logging on to the slurm server and using the command: _sbatch stimela_pull.sh_.
 
