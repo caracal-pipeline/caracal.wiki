@@ -25,6 +25,7 @@ echo "Submitting SLURM job to update Stimela images"
 source /users/username/.bashrc
 cd /scratch/users/username/path-to-stimela-image-folder
 source /scratch/users/username/venv/bin/activate
+export SINGULARITY_DISABLE_CACHE=true
 stimela pull -s
 deactivate
 
@@ -33,7 +34,7 @@ To avoid confusion: replace **username** by your actual username; **/scratch/use
 
 6. Submit the sbatch script above (let's call the file **stimela_pull.sh**) to slurm by logging on to the slurm server and using the command: _sbatch stimela_pull.sh_.
 
-Step 6 should start pulling images in the specified folder: **/scratch/users/username/path-to-stimela-image-folder** . Check for job completion using _squeue -u username_ .
+Step 6 should start pulling images in the specified folder: **/scratch/users/username/path-to-stimela-image-folder** . Check for job completion using _squeue -u username_ . Setting `SINGULARITY_DISABLE_CACHE` will force Singularity to download fresh images, bypassing cached versions.
 
 7. Transfer/copy the STIMELA_IMAGES folder to /software/astro/caracal/ and rename it to STIMELA_IMAGES_X.Y.Z , where X.Y.Z is the stimela version number.
 
