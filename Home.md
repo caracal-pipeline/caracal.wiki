@@ -3,7 +3,7 @@
 1. [[Caratekit test instructions]]  
 2. [[Radiopadre notebook pre release]]    
 3. [[Update Stimela images on ILIFU]]
-4. [[update the Caracal documentation]]
+4. [[Update the Caracal documentation]]
 
 ## Memos
 
